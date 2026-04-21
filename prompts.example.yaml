@@ -1,0 +1,229 @@
+# NYA TI Video Pipeline — Prompt File
+# Project: NYA Hospital Tower Showcase
+# Total video duration: ~20 seconds across 7 clips
+
+project: "NYA Hospital Tower"
+output_dir: "./output"
+
+# ─────────────────────────────────────────────
+# IMAGE PROMPTS
+# Generated via Nano Banana 2 (gemini-3.1-flash-image-preview)
+# All images: 4K, landscape 16:9, photorealistic
+# ─────────────────────────────────────────────
+
+images:
+  - id: img_01
+    label: "Exterior Establishing Shot"
+    prompt: >
+      Photorealistic architectural visualization, 16:9 landscape cinematic crop, 4K.
+      Golden hour, southwest sun at 30 degrees elevation. Wide low-angle shot looking up
+      at a modern glass curtain-wall high-rise tower, approximately 30 stories, rectangular
+      massing with a consistent mullion grid. Clear sky, warm directional sunlight casting
+      long shadows on the glass facade. No people. Hyper-detailed glass panels with
+      aluminum mullion grid, steel spandrel bands at each floor level. Shot from sidewalk
+      level, full building height visible. Ray-traced reflections in glass. Neutral warm
+      color grade, slightly desaturated. Editorial architectural photography aesthetic by
+      Hufton+Crow. No HDR processing. No lens flare. No god rays. No vignetting.
+      No fantasy geometry. Phase One medium format camera, 35mm equivalent lens.
+
+  - id: img_02
+    label: "X-Ray Structural Overlay"
+    prompt: >
+      Photorealistic architectural visualization, 16:9 landscape cinematic crop, 4K.
+      Same modern glass high-rise tower as previous image, same low angle, same golden
+      hour southwest lighting at 30 degrees elevation. The glass curtain-wall facade is
+      now semi-transparent. Beneath it: a realistic structural steel moment frame system
+      with accurately proportioned W-shape wide-flange columns and beams, concrete shear
+      core walls at building center, composite steel deck floors. Structural members
+      outlined with precise cool blue-white technical glow — subtle, thin lines, not neon.
+      No fantasy geometry. No decorative pseudo-structural elements. Photorealistic base
+      building with restrained technical overlay. No HDR. No lens flare. No vignetting.
+      Neutral warm color grade, slightly desaturated.
+
+  - id: img_03
+    label: "Lobby Wide Shot"
+    prompt: >
+      Interior architectural photography, photorealistic, 16:9 landscape, 4K.
+      Corporate high-rise lobby, soaring 30-foot ceilings, polished light grey stone
+      floor, floor-to-ceiling glazing on west facade flooding the space with warm 5500K
+      natural daylight. Minimal modern furnishings — a reception desk at far end, nothing
+      else cluttering the foreground. No people. No staircase visible in this shot —
+      wide open lobby volume showing full ceiling height. Exposed concrete ceiling with
+      linear recessed lighting slots. Warm neutral color palette. Shot from near entry
+      looking inward toward reception. Ray-traced global illumination, soft diffuse
+      daylight from west glazing, no artificial accent lighting. Architectural photography
+      by Iwan Baan. No HDR. No lens flare. No vignetting. No AI composite artifacts.
+
+  - id: img_04
+    label: "Lobby Pan Revealing Staircase"
+    prompt: >
+      Interior architectural photography, photorealistic, 16:9 landscape, 4K.
+      Same high-rise corporate lobby — polished grey stone floor, 30-foot ceilings,
+      west-facing floor-to-ceiling glazing with warm natural daylight. Camera panned
+      slightly right from lobby center. A signature architectural staircase comes into
+      view at the far end of the lobby. Cantilevered steel stringers fabricated from
+      HSS tube sections, floating glass-and-steel treads, minimal frameless glass
+      balustrade. The stair is seen in full from a distance — the full lobby foreground
+      visible. No people. Photorealistic materials: brushed steel, structural glass,
+      polished stone. Ray-traced lighting. No HDR. No lens flare. No vignetting.
+      Architectural photography by Hufton+Crow.
+
+  - id: img_05
+    label: "Staircase Mid-Shot"
+    prompt: >
+      Interior architectural photography close-up, photorealistic, 16:9 landscape, 4K.
+      Cantilevered architectural staircase at a high-rise corporate lobby. Camera at
+      eye level with the mid-flight landing. HSS tube steel stringers support floating
+      steel plate treads with a thin stone finish. Frameless structural glass balustrade
+      with stainless steel post connections. The structural geometry is precise and
+      elegant. Warm natural sidelight from west-facing glazing. Photorealistic materials:
+      brushed steel weld seams, laminated glass edges, polished stone treads. Underside
+      of treads shows clean steel plate construction. No people. Shallow depth of field
+      — mid-stair in focus, lobby softly blurred behind. No HDR. No lens flare. No
+      vignetting. Phase One camera, 50mm equivalent.
+
+  - id: img_06
+    label: "Structural Connection Detail"
+    prompt: >
+      Extreme close-up macro architectural photograph, photorealistic, 16:9 landscape, 4K.
+      A steel moment end-plate connection at the stringer-to-landing junction of a
+      cantilevered architectural staircase. Visible: A325 high-strength hex bolts in
+      a 4-bolt pattern through a steel moment end-plate, precision weld seams at plate
+      edges, an embed anchor plate at the slab edge with headed studs. A subtle golden
+      data-line overlay traces the load path through the connection geometry — thin,
+      single-pixel lines following force vectors, not decorative swirls. Photorealistic
+      steel textures with mill scale finish. Soft directional warm sidelight, dramatic
+      shadows. Shallow depth of field with bokeh behind. Dark warm background.
+      No HDR. No fantasy geometry. No decorative pseudo-structural elements.
+
+  - id: img_07
+    label: "Door Opening in Partition Wall"
+    prompt: >
+      Interior architectural photograph, photorealistic, 16:9 landscape, 4K.
+      Upper floor tenant improvement space. A white gypsum board drywall partition wall
+      with a surgically precise rectangular door rough opening — 3'-0" wide by 8'-0" tall.
+      Visible framing: steel stud king studs at each jamb, a built-up steel stud header
+      with blocking at the correct height, trimmer studs supporting the header. The
+      framing is structurally logical and accurately detailed. Beyond the opening: dim
+      warm light suggesting the next space. Construction-quality warm interior lighting.
+      Clean, white walls. No people. No debris. Photorealistic gypsum, steel stud, and
+      concrete floor materials. No HDR. No lens flare. No vignetting.
+
+  - id: img_08
+    label: "Office Interior"
+    prompt: >
+      Interior architectural photograph, photorealistic, 16:9 landscape, 4K.
+      Modern high-rise tenant improvement open-plan office space. Floor-to-ceiling
+      windows spanning the full west wall with a city skyline view, warm 5500K
+      natural daylight flooding in. Exposed ceiling showing structural open-web steel
+      joists, mechanical conduit runs neatly organized, sprinkler mains with pendant
+      heads — all clean, painted, and organized. Minimal modern workstations with
+      light wood surfaces, white chairs, no clutter. No people. Polished concrete
+      floor. Warm neutral color grade — slightly desaturated, editorial. The space
+      feels premium, calm, and technically precise. Architectural photography by
+      Iwan Baan. Ray-traced global illumination. No HDR. No lens flare. No vignetting.
+
+# ─────────────────────────────────────────────
+# VIDEO CLIP PROMPTS
+# Generated via Veo 3 (veo-3.0-generate-preview)
+# All clips: landscape 16:9, cinematic 24fps
+# ─────────────────────────────────────────────
+
+video_clips:
+  - id: clip_01
+    label: "Exterior to X-Ray Reveal"
+    duration_seconds: 3
+    reference_images: [img_01, img_02]
+    prompt: >
+      Cinematic architectural visualization, 16:9 landscape, 24fps. Camera holds
+      perfectly still — no movement whatsoever. A photorealistic glass curtain-wall
+      high-rise tower at golden hour. The glass facade slowly becomes semi-transparent,
+      dissolving in sections from the ground floor upward over 3 seconds, revealing
+      a structural steel moment frame skeleton beneath with a cool blue-white technical
+      glow on member outlines. The transition is slow, surgical, and deliberate — not
+      a flash or wipe. No camera shake. No handheld motion. No speed ramps. No lens
+      flare. No rack focus. Motorized tripod only. Neutral warm color grade.
+
+  - id: clip_02
+    label: "Entry Into Lobby"
+    duration_seconds: 3
+    reference_images: [img_01, img_03]
+    prompt: >
+      Cinematic architectural visualization, 16:9 landscape, 24fps. A slow, smooth
+      motorized dolly forward at approximately 0.5 meters per second from the building
+      exterior, moving through the glass entry facade — the glass dissolves as the
+      camera crosses the threshold. Inside: a high-end corporate lobby, soaring 30-foot
+      ceilings, polished stone floor, west-facing floor-to-ceiling glazing with warm
+      natural daylight. Camera settles into the lobby interior looking inward. No
+      camera shake. No handheld motion. No rack focus. Fluid gimbal movement only.
+      Neutral warm color grade. No HDR halos. No lens flare.
+
+  - id: clip_03
+    label: "Lobby Pan to Staircase Discovery"
+    duration_seconds: 3
+    reference_images: [img_03, img_04]
+    prompt: >
+      Cinematic architectural visualization, 16:9 landscape, 24fps. A slow, steady
+      horizontal pan right across the lobby interior at eye level — motorized head,
+      approximately 10 degrees per second. The open lobby volume is visible at first.
+      A cantilevered architectural staircase with HSS tube stringers and glass balustrade
+      gradually enters frame at the far end of the lobby. The camera slows and settles
+      as the staircase comes fully into view. No camera shake. No handheld motion.
+      No rack focus mid-shot. Fluid motorized pan only. Neutral warm color grade.
+      No HDR. No lens flare.
+
+  - id: clip_04
+    label: "Staircase Approach"
+    duration_seconds: 3
+    reference_images: [img_04, img_05]
+    prompt: >
+      Cinematic architectural visualization, 16:9 landscape, 24fps. Slow, smooth
+      motorized dolly forward at 0.4 meters per second across the lobby toward the
+      cantilevered staircase. The stair grows larger in frame. Camera settles into a
+      mid-shot of the stair flight at eye level — floating steel and stone treads,
+      HSS tube stringers, frameless glass balustrade. The camera holds on the
+      structural elegance of the stair form. No camera shake. No handheld motion.
+      No rack focus. Fluid gimbal movement only. Neutral warm color grade. No HDR.
+      No lens flare.
+
+  - id: clip_05
+    label: "Structural Connection Detail Zoom"
+    duration_seconds: 3
+    reference_images: [img_05, img_06]
+    prompt: >
+      Cinematic architectural visualization, 16:9 landscape, 24fps. A slow, precise
+      macro zoom into a steel moment end-plate connection on the staircase stringer —
+      A325 high-strength bolts, weld seams, embed anchor plate at slab edge. The zoom
+      is optical and controlled, approximately 0.3x zoom over 3 seconds. A subtle
+      golden data-line overlay traces load paths through the connection geometry —
+      thin, precise, following force vectors. The camera holds on the detail with
+      shallow depth of field. No camera shake. No handheld motion. No rack focus
+      mid-shot. No decorative swirls. Warm directional sidelight.
+
+  - id: clip_06
+    label: "Rise to Door Opening"
+    duration_seconds: 2
+    reference_images: [img_05, img_07]
+    prompt: >
+      Cinematic architectural visualization, 16:9 landscape, 24fps. Camera pulls back
+      slowly from the staircase connection detail and rises smoothly — a combined
+      pull-back and crane-up at approximately 0.5 meters per second vertical. The
+      movement carries the camera up the staircase to the upper floor level. It settles
+      on a drywall partition wall with a precisely framed door rough opening — steel
+      stud king studs, built-up header, trimmer columns visible. Camera holds on the
+      opening. No camera shake. No handheld motion. Fluid motorized crane movement.
+      Neutral warm color grade. No HDR. No lens flare.
+
+  - id: clip_07
+    label: "Through Door Into Office"
+    duration_seconds: 2
+    reference_images: [img_07, img_08]
+    prompt: >
+      Cinematic architectural visualization, 16:9 landscape, 24fps. Camera crosses
+      the door threshold at a slow, natural walking pace — approximately 0.6 meters
+      per second dolly forward. Beyond the door: a warm, sunlit open-plan high-rise
+      office with floor-to-ceiling city views, exposed ceiling structure, minimal
+      workstations. The camera eases to a gentle stop inside the space, settling on
+      the west-facing window wall and city skyline. Fade to black over the final
+      0.5 seconds. No camera shake. No handheld motion. Fluid motorized dolly only.
+      Neutral warm color grade. No HDR. No lens flare.

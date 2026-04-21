@@ -1,0 +1,6 @@
+.env
+prompts.yaml
+.venv/
+__pycache__
+output
+.DS_Store
